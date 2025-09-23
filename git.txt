@@ -14,7 +14,7 @@ git remote add esti_gyakorlas_megoldas https://github.com/bakopeter/esti_gyakorl
 
 (git branch --set-upstream-to=komplex_feladat/<branch> master)
 
- git push --set-upstream esti_gyakorlas_megoldas master
+ git push --set-upstream newgit master
 
 git status
 
